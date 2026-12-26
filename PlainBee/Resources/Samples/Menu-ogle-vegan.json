@@ -1,0 +1,46 @@
+{
+ "d": {
+  "__type": "service_service+FoodListInformationResponse",
+  "FoodList": [
+   {
+    "ObjectId": 9001,
+    "FoodName": "Örnek Sebze Çorbası (Vegan)",
+    "FoodType": "Çorba",
+    "TotalWeight": "95,00",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": [
+     {
+      "ObjectId": 1,
+      "SideEffectName": "Gluten içeren tahıllar ve bunların ürünleri"
+     }
+    ]
+   },
+   {
+    "ObjectId": 9002,
+    "FoodName": "Zeytinyağlı Örnek Fasulye",
+    "FoodType": "Vegan/Vejetaryen Ana Yemek",
+    "TotalWeight": "210,30",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": []
+   },
+   {
+    "ObjectId": 9003,
+    "FoodName": "Sade Pilav",
+    "FoodType": "Yan Yemek",
+    "TotalWeight": "350,00",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": []
+   },
+   {
+    "ObjectId": 9004,
+    "FoodName": "Meyve Tabağı",
+    "FoodType": "Tatlı-Salata-Meyve-İçecek Çeşitleri",
+    "TotalWeight": "90,40",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": []
+   }
+  ],
+  "StatusCode": 0,
+  "ResultMessage": "İşlem başarılı"
+ }
+}

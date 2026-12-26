@@ -1,0 +1,51 @@
+{
+ "d": {
+  "__type": "service_service+FoodListInformationResponse",
+  "FoodList": [
+   {
+    "ObjectId": 9001,
+    "FoodName": "Örnek Domates Çorbası",
+    "FoodType": "Çorba",
+    "TotalWeight": "120,50",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": [
+     {
+      "ObjectId": 1,
+      "SideEffectName": "Gluten içeren tahıllar ve bunların ürünleri"
+     }
+    ]
+   },
+   {
+    "ObjectId": 9002,
+    "FoodName": "Nohutlu Örnek Türlü",
+    "FoodType": "Vegan/Vejetaryen Ana Yemek",
+    "TotalWeight": "260,00",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": []
+   },
+   {
+    "ObjectId": 9003,
+    "FoodName": "Bulgur Pilavı",
+    "FoodType": "Yan Yemek",
+    "TotalWeight": "305,80",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": [
+     {
+      "ObjectId": 1,
+      "SideEffectName": "Gluten içeren tahıllar ve bunların ürünleri"
+     }
+    ]
+   },
+   {
+    "ObjectId": 9004,
+    "FoodName": "Mevsim Salatası",
+    "FoodType": "Tatlı-Salata-Meyve-İçecek Çeşitleri",
+    "TotalWeight": "85,20",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": []
+   }
+  ],
+  "StatusCode": 0,
+  "ResultMessage": "İşlem başarılı"
+ }
+}

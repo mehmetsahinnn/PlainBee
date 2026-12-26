@@ -1,0 +1,726 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01A4D72DBA7C230E5C8B5AC1 /* Odev-8.html in Resources */ = {isa = PBXBuildFile; fileRef = F71E767DF0EC18B58F430357 /* Odev-8.html */; };
+		07165F10F746B674F5FD6D8C /* LoginForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 521A06AC965EB46D04D09AA6 /* LoginForm.swift */; };
+		0B449F6B62E99EAD19A8F995 /* AssignmentViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 722428AEE998BE7264E14B06 /* AssignmentViews.swift */; };
+		0E0D9C652D1B4DF75EF19D51 /* 2.20-Yoklama.html in Resources */ = {isa = PBXBuildFile; fileRef = D5C2763506ADC513CEDA42F9 /* 2.20-Yoklama.html */; };
+		177A324C7AE016CBB6782ECC /* 1.10-Notlar.html in Resources */ = {isa = PBXBuildFile; fileRef = 38FFE0633777C359389FBC7E /* 1.10-Notlar.html */; };
+		1A3E23C6F136F9978D2B48EF /* ExamViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DF1E256F8D2E5963CF3187A /* ExamViews.swift */; };
+		20DFE6C210BB12560EDEFC3C /* GradePlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF128BEC6567DF9488A2BAF9 /* GradePlannerView.swift */; };
+		29570D6A85252A453790CBB5 /* 2.20-SinifBilgileri.html in Resources */ = {isa = PBXBuildFile; fileRef = F2867164CF2431E8F0A723FF /* 2.20-SinifBilgileri.html */; };
+		2F706B57849F53BC1A54CA41 /* AnnouncementViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2972F97F9601C84FD255F886 /* AnnouncementViews.swift */; };
+		3278F0ADDDCF1D90019F9EC8 /* Graduation.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF596CB9D830513CF8C23368 /* Graduation.swift */; };
+		39F9E4CAF48E0AE96E2A8838 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D529A7CFA36B5E71EBF2354B /* LoginView.swift */; };
+		3A6955CD452445FBBFE37A3E /* GraduationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BB05F49B7AA5979AA40CEB0 /* GraduationTests.swift */; };
+		3D5688B47244D9728F7D9361 /* 1.10-SinifBilgileri.html in Resources */ = {isa = PBXBuildFile; fileRef = FCE3EC96CA282807EF02507E /* 1.10-SinifBilgileri.html */; };
+		3DB786F81860560DE0AC6DB7 /* Odev-7.html in Resources */ = {isa = PBXBuildFile; fileRef = EE0CEC9A3A5BA61D393E6965 /* Odev-7.html */; };
+		44A606B9B102352915A22B58 /* Page.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F0FA2230DDC56DEC4E42EC2 /* Page.swift */; };
+		485DF29891352BFBE9B3757D /* PageList.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0B778367BEDEB1B565D6507 /* PageList.swift */; };
+		49D4C64DCC128BCE34FF3080 /* LiveSite.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06FADB6EF1D882192EE3CDEB /* LiveSite.swift */; };
+		5067C2516660FC55709F62EE /* FilesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52273FE053D03B27989AAB59 /* FilesView.swift */; };
+		554A512C5F28B4E5376F67D7 /* SinifDosyalari-g50.html in Resources */ = {isa = PBXBuildFile; fileRef = 27D020592276D3DAA26A15FC /* SinifDosyalari-g50.html */; };
+		58ACBB0072B6004D1902FDB2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F5D08C05F4D2D5AF3C6AF35E /* Assets.xcassets */; };
+		62A89150EF1BFF0F3BBFBDC5 /* HTMLExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C6FAFEF52BD0FF0A67D9926 /* HTMLExtractor.swift */; };
+		6939079E538B81595406FA63 /* PageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81AD2C969698728E4CBC3A19 /* PageStore.swift */; };
+		72AECEB85D374450FDD796C5 /* NinovaWebSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 196C9DEA8CD4E6E52912208C /* NinovaWebSheet.swift */; };
+		74B374ABB9C9F75FCAE334E6 /* Site.swift in Sources */ = {isa = PBXBuildFile; fileRef = 253F6F99D3AC7133586FBC6B /* Site.swift */; };
+		767ADBC4B9F284F936AED9D3 /* Menu-aksam-vegan.json in Resources */ = {isa = PBXBuildFile; fileRef = 0ABE51DE218372083E795F85 /* Menu-aksam-vegan.json */; };
+		77A5EF65F9417EFDFE4EAC35 /* GraduationViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64375C782BC03C4C68624DCA /* GraduationViews.swift */; };
+		7CFA8B22CFD4B2D107BE2B83 /* 1.10-Yoklama.html in Resources */ = {isa = PBXBuildFile; fileRef = C560979928D4C6F18E3F08A6 /* 1.10-Yoklama.html */; };
+		7F309CB7976B0B8F4FC4FF3D /* FileDownload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50BC4909A4E31DE0598E7987 /* FileDownload.swift */; };
+		7FFB91DD7F4C8E3D3754DD4D /* 1.10-Duyurular.html in Resources */ = {isa = PBXBuildFile; fileRef = 8EA4931FCD814610AE198902 /* 1.10-Duyurular.html */; };
+		8A6CEC0BE49E7B5A41E1DC52 /* GradeForecast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90D391AE98EBE9FBD286D18A /* GradeForecast.swift */; };
+		8AA3FE16133BF4846B2BCE9B /* Resource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E374D1C4CA68C9021422989 /* Resource.swift */; };
+		92BCAD44DCF9ADB6D6633F6F /* OBSSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102A801A6B27AD40C83BA42F /* OBSSource.swift */; };
+		958FD67BD60490A24082C82C /* SessionVault.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C152D380A405F6713B8265E /* SessionVault.swift */; };
+		98E6F9C4DEDE757D3A140876 /* Duyuru-1.html in Resources */ = {isa = PBXBuildFile; fileRef = 50FB4B309C4B1B9F47866518 /* Duyuru-1.html */; };
+		A24570DAD51C23A6998A10D5 /* Finaller.json in Resources */ = {isa = PBXBuildFile; fileRef = 06B24A846911D6FF00EEDDBE /* Finaller.json */; };
+		A250F803A0AB4DDFB4069485 /* DailyMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8034A6AFDE84A5EB8076A6E9 /* DailyMenu.swift */; };
+		AD1DC3A70104F296797AFD64 /* 2.20-Odevler.html in Resources */ = {isa = PBXBuildFile; fileRef = 098D011AA6383B3E131F3C19 /* 2.20-Odevler.html */; };
+		AD757913774B8C8AD11AE1FB /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11077AF8DF5CAA0134DB901 /* RootView.swift */; };
+		AE23BAD3D45959EE3F33C9AC /* 1.10-Odevler.html in Resources */ = {isa = PBXBuildFile; fileRef = 5C7BFC542CE3995ECAE6DBD9 /* 1.10-Odevler.html */; };
+		AF5AA04296E5404C0DEADC8C /* Odev-6.html in Resources */ = {isa = PBXBuildFile; fileRef = 57391ED22DEACE1C8D506650 /* Odev-6.html */; };
+		B50CDBD548BD168C5A717BF0 /* PlainBeeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81D7C80FBD205D6397178A26 /* PlainBeeApp.swift */; };
+		B5117B9A3F297F89D937DCEF /* Extractors.js in Resources */ = {isa = PBXBuildFile; fileRef = E6CCD759D846E1A0B529995A /* Extractors.js */; };
+		BB35BFE5A7F6F771493B1685 /* MenuTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90910CD61C5BE3DF49796AF1 /* MenuTests.swift */; };
+		BD190EE160B3696AC2DD5A17 /* SessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 011E6C6C012B0CD550D9BF63 /* SessionTests.swift */; };
+		C308E5FA7FA3B6A2BB187368 /* NinovaError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6030582DADD8F7C2BB1844E8 /* NinovaError.swift */; };
+		C839BA0428BD1751ADFFA79D /* 2.20-Duyurular.html in Resources */ = {isa = PBXBuildFile; fileRef = 866D342D157508B20628282F /* 2.20-Duyurular.html */; };
+		C979BABA912981C6F12827E8 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73E89170D379CC4129D2922 /* SettingsView.swift */; };
+		C9936985FB90C464383F3BB2 /* DersDosyalari.html in Resources */ = {isa = PBXBuildFile; fileRef = 3FE812FED35FC3D00EFFC8CC /* DersDosyalari.html */; };
+		CAC9D6A8C88F937DE3D8A132 /* Kampus-1.html in Resources */ = {isa = PBXBuildFile; fileRef = A57AA2CAC284D1DFDCE156FB /* Kampus-1.html */; };
+		CD5A8BAA1279D89E330B34D1 /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E60BDDA1036BE976BEE4EAB /* MenuView.swift */; };
+		D49B35086BF23707A88D137E /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 473D05C0A548A995DBB4051B /* HomeView.swift */; };
+		D63D2EFCB4ADC7468B725BCB /* SinifDosyalari.html in Resources */ = {isa = PBXBuildFile; fileRef = 35D9C0837A6AC809B06C1501 /* SinifDosyalari.html */; };
+		D82AD1354813AA8EA79F48A5 /* Menu-ogle-vegan.json in Resources */ = {isa = PBXBuildFile; fileRef = 027ECA2DB65646BA548115B3 /* Menu-ogle-vegan.json */; };
+		DCCB7CCB7F6439AB1DBED036 /* Mezuniyet.json in Resources */ = {isa = PBXBuildFile; fileRef = F5121512B7B3789CDAC1313D /* Mezuniyet.json */; };
+		DEEEC8C7943585E7C586A3AA /* ExamCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9FEB79F51D5FCE11EAAD563 /* ExamCalendar.swift */; };
+		DF16EB892D5A2978BF66FA4D /* SampleNinova.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD8726671B09930D88F568D0 /* SampleNinova.swift */; };
+		DF4795AA29FF4CE52A5FC60F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9B7B2D4A1ABAAD3C0B18B24 /* Models.swift */; };
+		E09AC803C1913C6328D8F94F /* ExtractorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83C0787E9BD4366B6FF9A1BB /* ExtractorTests.swift */; };
+		E3F4B5FDE3D06E8AD560D164 /* CourseViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48623C0EEC1F2A1684EE0953 /* CourseViews.swift */; };
+		E7E85610098841B7F90D3149 /* Menu-aksam-genel.json in Resources */ = {isa = PBXBuildFile; fileRef = 16E33C75479640A5BA25C8D3 /* Menu-aksam-genel.json */; };
+		EDFC12EA2E93FC7EC448D99A /* Duyuru-2.html in Resources */ = {isa = PBXBuildFile; fileRef = 3C340CD78600AD48E59D5078 /* Duyuru-2.html */; };
+		F769307AE5D7C047BBC76738 /* Kampus-1-Odevler.html in Resources */ = {isa = PBXBuildFile; fileRef = 99F2E8EB40A4BC3B36480F66 /* Kampus-1-Odevler.html */; };
+		F7FAF42A89507DFF823C2FC8 /* Kampus-1-Duyurular.html in Resources */ = {isa = PBXBuildFile; fileRef = EC7C5C2B4951F2B380E313CD /* Kampus-1-Duyurular.html */; };
+		F9B07D5B46254CEA5CB49884 /* Duyuru-3.html in Resources */ = {isa = PBXBuildFile; fileRef = 12D9A09673EBB01F9DAFEC6D /* Duyuru-3.html */; };
+		FAD84248CEA39DDCA3C9797E /* 2.20-Notlar.html in Resources */ = {isa = PBXBuildFile; fileRef = 4B67A4182C7413E6C61223B9 /* 2.20-Notlar.html */; };
+		FB3BA61EB625734C56416200 /* Menu-ogle-genel.json in Resources */ = {isa = PBXBuildFile; fileRef = 94C7EB5345464EBD8013DD7A /* Menu-ogle-genel.json */; };
+		FE866BAD35CAE1F92A44A087 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E75541581B93AC7DA2E2DB45 /* AppModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A31A1F462BD26A0D9DFFB6EA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31510A6F239D45BDE7770E8A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E73FC49CBD2A2441F5B525F0;
+			remoteInfo = PlainBee;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		011E6C6C012B0CD550D9BF63 /* SessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionTests.swift; sourceTree = "<group>"; };
+		027ECA2DB65646BA548115B3 /* Menu-ogle-vegan.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Menu-ogle-vegan.json"; sourceTree = "<group>"; };
+		06B24A846911D6FF00EEDDBE /* Finaller.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Finaller.json; sourceTree = "<group>"; };
+		06FADB6EF1D882192EE3CDEB /* LiveSite.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveSite.swift; sourceTree = "<group>"; };
+		098D011AA6383B3E131F3C19 /* 2.20-Odevler.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "2.20-Odevler.html"; sourceTree = "<group>"; };
+		0ABE51DE218372083E795F85 /* Menu-aksam-vegan.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Menu-aksam-vegan.json"; sourceTree = "<group>"; };
+		102A801A6B27AD40C83BA42F /* OBSSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OBSSource.swift; sourceTree = "<group>"; };
+		12D9A09673EBB01F9DAFEC6D /* Duyuru-3.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "Duyuru-3.html"; sourceTree = "<group>"; };
+		16E33C75479640A5BA25C8D3 /* Menu-aksam-genel.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Menu-aksam-genel.json"; sourceTree = "<group>"; };
+		196C9DEA8CD4E6E52912208C /* NinovaWebSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NinovaWebSheet.swift; sourceTree = "<group>"; };
+		1C152D380A405F6713B8265E /* SessionVault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionVault.swift; sourceTree = "<group>"; };
+		253F6F99D3AC7133586FBC6B /* Site.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Site.swift; sourceTree = "<group>"; };
+		27D020592276D3DAA26A15FC /* SinifDosyalari-g50.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "SinifDosyalari-g50.html"; sourceTree = "<group>"; };
+		2972F97F9601C84FD255F886 /* AnnouncementViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnouncementViews.swift; sourceTree = "<group>"; };
+		2BB05F49B7AA5979AA40CEB0 /* GraduationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraduationTests.swift; sourceTree = "<group>"; };
+		35D9C0837A6AC809B06C1501 /* SinifDosyalari.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = SinifDosyalari.html; sourceTree = "<group>"; };
+		38FFE0633777C359389FBC7E /* 1.10-Notlar.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "1.10-Notlar.html"; sourceTree = "<group>"; };
+		3C340CD78600AD48E59D5078 /* Duyuru-2.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "Duyuru-2.html"; sourceTree = "<group>"; };
+		3E60BDDA1036BE976BEE4EAB /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+		3F0FA2230DDC56DEC4E42EC2 /* Page.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Page.swift; sourceTree = "<group>"; };
+		3FE812FED35FC3D00EFFC8CC /* DersDosyalari.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = DersDosyalari.html; sourceTree = "<group>"; };
+		473D05C0A548A995DBB4051B /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		48623C0EEC1F2A1684EE0953 /* CourseViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseViews.swift; sourceTree = "<group>"; };
+		4B67A4182C7413E6C61223B9 /* 2.20-Notlar.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "2.20-Notlar.html"; sourceTree = "<group>"; };
+		50BC4909A4E31DE0598E7987 /* FileDownload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileDownload.swift; sourceTree = "<group>"; };
+		50FB4B309C4B1B9F47866518 /* Duyuru-1.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "Duyuru-1.html"; sourceTree = "<group>"; };
+		521A06AC965EB46D04D09AA6 /* LoginForm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginForm.swift; sourceTree = "<group>"; };
+		52273FE053D03B27989AAB59 /* FilesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilesView.swift; sourceTree = "<group>"; };
+		564D8A2DDAF75853E2DCEA21 /* PlainBee.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PlainBee.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		57391ED22DEACE1C8D506650 /* Odev-6.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "Odev-6.html"; sourceTree = "<group>"; };
+		5C7BFC542CE3995ECAE6DBD9 /* 1.10-Odevler.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "1.10-Odevler.html"; sourceTree = "<group>"; };
+		6030582DADD8F7C2BB1844E8 /* NinovaError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NinovaError.swift; sourceTree = "<group>"; };
+		64375C782BC03C4C68624DCA /* GraduationViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraduationViews.swift; sourceTree = "<group>"; };
+		6C6FAFEF52BD0FF0A67D9926 /* HTMLExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTMLExtractor.swift; sourceTree = "<group>"; };
+		722428AEE998BE7264E14B06 /* AssignmentViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssignmentViews.swift; sourceTree = "<group>"; };
+		7E374D1C4CA68C9021422989 /* Resource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Resource.swift; sourceTree = "<group>"; };
+		8034A6AFDE84A5EB8076A6E9 /* DailyMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyMenu.swift; sourceTree = "<group>"; };
+		81AD2C969698728E4CBC3A19 /* PageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageStore.swift; sourceTree = "<group>"; };
+		81D7C80FBD205D6397178A26 /* PlainBeeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlainBeeApp.swift; sourceTree = "<group>"; };
+		83C0787E9BD4366B6FF9A1BB /* ExtractorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtractorTests.swift; sourceTree = "<group>"; };
+		866D342D157508B20628282F /* 2.20-Duyurular.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "2.20-Duyurular.html"; sourceTree = "<group>"; };
+		8B265E706ABB637BD7CA088F /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		8DF1E256F8D2E5963CF3187A /* ExamViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExamViews.swift; sourceTree = "<group>"; };
+		8EA4931FCD814610AE198902 /* 1.10-Duyurular.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "1.10-Duyurular.html"; sourceTree = "<group>"; };
+		90910CD61C5BE3DF49796AF1 /* MenuTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuTests.swift; sourceTree = "<group>"; };
+		90D391AE98EBE9FBD286D18A /* GradeForecast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradeForecast.swift; sourceTree = "<group>"; };
+		94C7EB5345464EBD8013DD7A /* Menu-ogle-genel.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Menu-ogle-genel.json"; sourceTree = "<group>"; };
+		99F2E8EB40A4BC3B36480F66 /* Kampus-1-Odevler.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "Kampus-1-Odevler.html"; sourceTree = "<group>"; };
+		A57AA2CAC284D1DFDCE156FB /* Kampus-1.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "Kampus-1.html"; sourceTree = "<group>"; };
+		A73E89170D379CC4129D2922 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		ADD64F20A82D33E7D9DBE0A2 /* PlainBeeTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PlainBeeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C560979928D4C6F18E3F08A6 /* 1.10-Yoklama.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "1.10-Yoklama.html"; sourceTree = "<group>"; };
+		D529A7CFA36B5E71EBF2354B /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		D5C2763506ADC513CEDA42F9 /* 2.20-Yoklama.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "2.20-Yoklama.html"; sourceTree = "<group>"; };
+		D9FEB79F51D5FCE11EAAD563 /* ExamCalendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExamCalendar.swift; sourceTree = "<group>"; };
+		DD8726671B09930D88F568D0 /* SampleNinova.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleNinova.swift; sourceTree = "<group>"; };
+		E0B778367BEDEB1B565D6507 /* PageList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageList.swift; sourceTree = "<group>"; };
+		E6CCD759D846E1A0B529995A /* Extractors.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Extractors.js; sourceTree = "<group>"; };
+		E75541581B93AC7DA2E2DB45 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		E9B7B2D4A1ABAAD3C0B18B24 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		EC7C5C2B4951F2B380E313CD /* Kampus-1-Duyurular.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "Kampus-1-Duyurular.html"; sourceTree = "<group>"; };
+		EE0CEC9A3A5BA61D393E6965 /* Odev-7.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "Odev-7.html"; sourceTree = "<group>"; };
+		F11077AF8DF5CAA0134DB901 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		F2867164CF2431E8F0A723FF /* 2.20-SinifBilgileri.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "2.20-SinifBilgileri.html"; sourceTree = "<group>"; };
+		F5121512B7B3789CDAC1313D /* Mezuniyet.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Mezuniyet.json; sourceTree = "<group>"; };
+		F5D08C05F4D2D5AF3C6AF35E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F71E767DF0EC18B58F430357 /* Odev-8.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "Odev-8.html"; sourceTree = "<group>"; };
+		FCE3EC96CA282807EF02507E /* 1.10-SinifBilgileri.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "1.10-SinifBilgileri.html"; sourceTree = "<group>"; };
+		FF128BEC6567DF9488A2BAF9 /* GradePlannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradePlannerView.swift; sourceTree = "<group>"; };
+		FF596CB9D830513CF8C23368 /* Graduation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Graduation.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		17B85327C0CB0E1DA9818F05 /* PlainBee */ = {
+			isa = PBXGroup;
+			children = (
+				9C6AB633DB699D74235C3FD4 /* App */,
+				764D3A42B9A637D1992C923C /* Ninova */,
+				C99887556375F8077EAE3A15 /* Resources */,
+				4088981CE9E283C82DC8CBDA /* Views */,
+			);
+			path = PlainBee;
+			sourceTree = "<group>";
+		};
+		4088981CE9E283C82DC8CBDA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2972F97F9601C84FD255F886 /* AnnouncementViews.swift */,
+				722428AEE998BE7264E14B06 /* AssignmentViews.swift */,
+				48623C0EEC1F2A1684EE0953 /* CourseViews.swift */,
+				8DF1E256F8D2E5963CF3187A /* ExamViews.swift */,
+				52273FE053D03B27989AAB59 /* FilesView.swift */,
+				FF128BEC6567DF9488A2BAF9 /* GradePlannerView.swift */,
+				64375C782BC03C4C68624DCA /* GraduationViews.swift */,
+				473D05C0A548A995DBB4051B /* HomeView.swift */,
+				D529A7CFA36B5E71EBF2354B /* LoginView.swift */,
+				3E60BDDA1036BE976BEE4EAB /* MenuView.swift */,
+				196C9DEA8CD4E6E52912208C /* NinovaWebSheet.swift */,
+				E0B778367BEDEB1B565D6507 /* PageList.swift */,
+				F11077AF8DF5CAA0134DB901 /* RootView.swift */,
+				A73E89170D379CC4129D2922 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		64D4CB1C88865E9F62480293 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				564D8A2DDAF75853E2DCEA21 /* PlainBee.app */,
+				ADD64F20A82D33E7D9DBE0A2 /* PlainBeeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6D22C0299A238FBF01CAB478 = {
+			isa = PBXGroup;
+			children = (
+				BE05E87019ED9220CF0B96F1 /* Config */,
+				17B85327C0CB0E1DA9818F05 /* PlainBee */,
+				BD6E08EBD49E7E00C5D4889F /* PlainBeeTests */,
+				64D4CB1C88865E9F62480293 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		764D3A42B9A637D1992C923C /* Ninova */ = {
+			isa = PBXGroup;
+			children = (
+				8034A6AFDE84A5EB8076A6E9 /* DailyMenu.swift */,
+				D9FEB79F51D5FCE11EAAD563 /* ExamCalendar.swift */,
+				50BC4909A4E31DE0598E7987 /* FileDownload.swift */,
+				90D391AE98EBE9FBD286D18A /* GradeForecast.swift */,
+				FF596CB9D830513CF8C23368 /* Graduation.swift */,
+				6C6FAFEF52BD0FF0A67D9926 /* HTMLExtractor.swift */,
+				06FADB6EF1D882192EE3CDEB /* LiveSite.swift */,
+				521A06AC965EB46D04D09AA6 /* LoginForm.swift */,
+				E9B7B2D4A1ABAAD3C0B18B24 /* Models.swift */,
+				6030582DADD8F7C2BB1844E8 /* NinovaError.swift */,
+				102A801A6B27AD40C83BA42F /* OBSSource.swift */,
+				3F0FA2230DDC56DEC4E42EC2 /* Page.swift */,
+				81AD2C969698728E4CBC3A19 /* PageStore.swift */,
+				DD8726671B09930D88F568D0 /* SampleNinova.swift */,
+				1C152D380A405F6713B8265E /* SessionVault.swift */,
+				253F6F99D3AC7133586FBC6B /* Site.swift */,
+			);
+			path = Ninova;
+			sourceTree = "<group>";
+		};
+		9C6AB633DB699D74235C3FD4 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				E75541581B93AC7DA2E2DB45 /* AppModel.swift */,
+				81D7C80FBD205D6397178A26 /* PlainBeeApp.swift */,
+				7E374D1C4CA68C9021422989 /* Resource.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B215E462775C952951169EE3 /* Samples */ = {
+			isa = PBXGroup;
+			children = (
+				8EA4931FCD814610AE198902 /* 1.10-Duyurular.html */,
+				38FFE0633777C359389FBC7E /* 1.10-Notlar.html */,
+				5C7BFC542CE3995ECAE6DBD9 /* 1.10-Odevler.html */,
+				FCE3EC96CA282807EF02507E /* 1.10-SinifBilgileri.html */,
+				C560979928D4C6F18E3F08A6 /* 1.10-Yoklama.html */,
+				866D342D157508B20628282F /* 2.20-Duyurular.html */,
+				4B67A4182C7413E6C61223B9 /* 2.20-Notlar.html */,
+				098D011AA6383B3E131F3C19 /* 2.20-Odevler.html */,
+				F2867164CF2431E8F0A723FF /* 2.20-SinifBilgileri.html */,
+				D5C2763506ADC513CEDA42F9 /* 2.20-Yoklama.html */,
+				3FE812FED35FC3D00EFFC8CC /* DersDosyalari.html */,
+				50FB4B309C4B1B9F47866518 /* Duyuru-1.html */,
+				3C340CD78600AD48E59D5078 /* Duyuru-2.html */,
+				12D9A09673EBB01F9DAFEC6D /* Duyuru-3.html */,
+				06B24A846911D6FF00EEDDBE /* Finaller.json */,
+				EC7C5C2B4951F2B380E313CD /* Kampus-1-Duyurular.html */,
+				99F2E8EB40A4BC3B36480F66 /* Kampus-1-Odevler.html */,
+				A57AA2CAC284D1DFDCE156FB /* Kampus-1.html */,
+				16E33C75479640A5BA25C8D3 /* Menu-aksam-genel.json */,
+				0ABE51DE218372083E795F85 /* Menu-aksam-vegan.json */,
+				94C7EB5345464EBD8013DD7A /* Menu-ogle-genel.json */,
+				027ECA2DB65646BA548115B3 /* Menu-ogle-vegan.json */,
+				F5121512B7B3789CDAC1313D /* Mezuniyet.json */,
+				57391ED22DEACE1C8D506650 /* Odev-6.html */,
+				EE0CEC9A3A5BA61D393E6965 /* Odev-7.html */,
+				F71E767DF0EC18B58F430357 /* Odev-8.html */,
+				27D020592276D3DAA26A15FC /* SinifDosyalari-g50.html */,
+				35D9C0837A6AC809B06C1501 /* SinifDosyalari.html */,
+			);
+			path = Samples;
+			sourceTree = "<group>";
+		};
+		BD6E08EBD49E7E00C5D4889F /* PlainBeeTests */ = {
+			isa = PBXGroup;
+			children = (
+				83C0787E9BD4366B6FF9A1BB /* ExtractorTests.swift */,
+				2BB05F49B7AA5979AA40CEB0 /* GraduationTests.swift */,
+				90910CD61C5BE3DF49796AF1 /* MenuTests.swift */,
+				011E6C6C012B0CD550D9BF63 /* SessionTests.swift */,
+			);
+			path = PlainBeeTests;
+			sourceTree = "<group>";
+		};
+		BE05E87019ED9220CF0B96F1 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				8B265E706ABB637BD7CA088F /* Signing.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		C99887556375F8077EAE3A15 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F5D08C05F4D2D5AF3C6AF35E /* Assets.xcassets */,
+				E6CCD759D846E1A0B529995A /* Extractors.js */,
+				B215E462775C952951169EE3 /* Samples */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B773AD148CE6084503D449C2 /* PlainBeeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 37CB2262A46C35815856E914 /* Build configuration list for PBXNativeTarget "PlainBeeTests" */;
+			buildPhases = (
+				5DA00BDD83523AE8B7FDAB43 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B1E72927BCEB47EA14AC3C51 /* PBXTargetDependency */,
+			);
+			name = PlainBeeTests;
+			packageProductDependencies = (
+			);
+			productName = PlainBeeTests;
+			productReference = ADD64F20A82D33E7D9DBE0A2 /* PlainBeeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E73FC49CBD2A2441F5B525F0 /* PlainBee */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7A47CE2F37D63CE5511CD748 /* Build configuration list for PBXNativeTarget "PlainBee" */;
+			buildPhases = (
+				27B9AD1D1072D6FB35BFF8DD /* Sources */,
+				0870730A43E9FC9D8C5998B1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PlainBee;
+			packageProductDependencies = (
+			);
+			productName = PlainBee;
+			productReference = 564D8A2DDAF75853E2DCEA21 /* PlainBee.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		31510A6F239D45BDE7770E8A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					B773AD148CE6084503D449C2 = {
+						ProvisioningStyle = Automatic;
+					};
+					E73FC49CBD2A2441F5B525F0 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 30BF23F17D53A7CCA97626E8 /* Build configuration list for PBXProject "PlainBee" */;
+			developmentRegion = tr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				tr,
+			);
+			mainGroup = 6D22C0299A238FBF01CAB478;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 64D4CB1C88865E9F62480293 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E73FC49CBD2A2441F5B525F0 /* PlainBee */,
+				B773AD148CE6084503D449C2 /* PlainBeeTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0870730A43E9FC9D8C5998B1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7FFB91DD7F4C8E3D3754DD4D /* 1.10-Duyurular.html in Resources */,
+				177A324C7AE016CBB6782ECC /* 1.10-Notlar.html in Resources */,
+				AE23BAD3D45959EE3F33C9AC /* 1.10-Odevler.html in Resources */,
+				3D5688B47244D9728F7D9361 /* 1.10-SinifBilgileri.html in Resources */,
+				7CFA8B22CFD4B2D107BE2B83 /* 1.10-Yoklama.html in Resources */,
+				C839BA0428BD1751ADFFA79D /* 2.20-Duyurular.html in Resources */,
+				FAD84248CEA39DDCA3C9797E /* 2.20-Notlar.html in Resources */,
+				AD1DC3A70104F296797AFD64 /* 2.20-Odevler.html in Resources */,
+				29570D6A85252A453790CBB5 /* 2.20-SinifBilgileri.html in Resources */,
+				0E0D9C652D1B4DF75EF19D51 /* 2.20-Yoklama.html in Resources */,
+				58ACBB0072B6004D1902FDB2 /* Assets.xcassets in Resources */,
+				C9936985FB90C464383F3BB2 /* DersDosyalari.html in Resources */,
+				98E6F9C4DEDE757D3A140876 /* Duyuru-1.html in Resources */,
+				EDFC12EA2E93FC7EC448D99A /* Duyuru-2.html in Resources */,
+				F9B07D5B46254CEA5CB49884 /* Duyuru-3.html in Resources */,
+				B5117B9A3F297F89D937DCEF /* Extractors.js in Resources */,
+				A24570DAD51C23A6998A10D5 /* Finaller.json in Resources */,
+				F7FAF42A89507DFF823C2FC8 /* Kampus-1-Duyurular.html in Resources */,
+				F769307AE5D7C047BBC76738 /* Kampus-1-Odevler.html in Resources */,
+				CAC9D6A8C88F937DE3D8A132 /* Kampus-1.html in Resources */,
+				E7E85610098841B7F90D3149 /* Menu-aksam-genel.json in Resources */,
+				767ADBC4B9F284F936AED9D3 /* Menu-aksam-vegan.json in Resources */,
+				FB3BA61EB625734C56416200 /* Menu-ogle-genel.json in Resources */,
+				D82AD1354813AA8EA79F48A5 /* Menu-ogle-vegan.json in Resources */,
+				DCCB7CCB7F6439AB1DBED036 /* Mezuniyet.json in Resources */,
+				AF5AA04296E5404C0DEADC8C /* Odev-6.html in Resources */,
+				3DB786F81860560DE0AC6DB7 /* Odev-7.html in Resources */,
+				01A4D72DBA7C230E5C8B5AC1 /* Odev-8.html in Resources */,
+				554A512C5F28B4E5376F67D7 /* SinifDosyalari-g50.html in Resources */,
+				D63D2EFCB4ADC7468B725BCB /* SinifDosyalari.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		27B9AD1D1072D6FB35BFF8DD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2F706B57849F53BC1A54CA41 /* AnnouncementViews.swift in Sources */,
+				FE866BAD35CAE1F92A44A087 /* AppModel.swift in Sources */,
+				0B449F6B62E99EAD19A8F995 /* AssignmentViews.swift in Sources */,
+				E3F4B5FDE3D06E8AD560D164 /* CourseViews.swift in Sources */,
+				A250F803A0AB4DDFB4069485 /* DailyMenu.swift in Sources */,
+				DEEEC8C7943585E7C586A3AA /* ExamCalendar.swift in Sources */,
+				1A3E23C6F136F9978D2B48EF /* ExamViews.swift in Sources */,
+				7F309CB7976B0B8F4FC4FF3D /* FileDownload.swift in Sources */,
+				5067C2516660FC55709F62EE /* FilesView.swift in Sources */,
+				8A6CEC0BE49E7B5A41E1DC52 /* GradeForecast.swift in Sources */,
+				20DFE6C210BB12560EDEFC3C /* GradePlannerView.swift in Sources */,
+				3278F0ADDDCF1D90019F9EC8 /* Graduation.swift in Sources */,
+				77A5EF65F9417EFDFE4EAC35 /* GraduationViews.swift in Sources */,
+				62A89150EF1BFF0F3BBFBDC5 /* HTMLExtractor.swift in Sources */,
+				D49B35086BF23707A88D137E /* HomeView.swift in Sources */,
+				49D4C64DCC128BCE34FF3080 /* LiveSite.swift in Sources */,
+				07165F10F746B674F5FD6D8C /* LoginForm.swift in Sources */,
+				39F9E4CAF48E0AE96E2A8838 /* LoginView.swift in Sources */,
+				CD5A8BAA1279D89E330B34D1 /* MenuView.swift in Sources */,
+				DF4795AA29FF4CE52A5FC60F /* Models.swift in Sources */,
+				C308E5FA7FA3B6A2BB187368 /* NinovaError.swift in Sources */,
+				72AECEB85D374450FDD796C5 /* NinovaWebSheet.swift in Sources */,
+				92BCAD44DCF9ADB6D6633F6F /* OBSSource.swift in Sources */,
+				44A606B9B102352915A22B58 /* Page.swift in Sources */,
+				485DF29891352BFBE9B3757D /* PageList.swift in Sources */,
+				6939079E538B81595406FA63 /* PageStore.swift in Sources */,
+				B50CDBD548BD168C5A717BF0 /* PlainBeeApp.swift in Sources */,
+				8AA3FE16133BF4846B2BCE9B /* Resource.swift in Sources */,
+				AD757913774B8C8AD11AE1FB /* RootView.swift in Sources */,
+				DF16EB892D5A2978BF66FA4D /* SampleNinova.swift in Sources */,
+				958FD67BD60490A24082C82C /* SessionVault.swift in Sources */,
+				C979BABA912981C6F12827E8 /* SettingsView.swift in Sources */,
+				74B374ABB9C9F75FCAE334E6 /* Site.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5DA00BDD83523AE8B7FDAB43 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E09AC803C1913C6328D8F94F /* ExtractorTests.swift in Sources */,
+				3A6955CD452445FBBFE37A3E /* GraduationTests.swift in Sources */,
+				BB35BFE5A7F6F771493B1685 /* MenuTests.swift in Sources */,
+				BD190EE160B3696AC2DD5A17 /* SessionTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B1E72927BCEB47EA14AC3C51 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E73FC49CBD2A2441F5B525F0 /* PlainBee */;
+			targetProxy = A31A1F462BD26A0D9DFFB6EA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		21E02505B6211E7B6004EBD2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PlainBee;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.plainbee;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		301151D0709DE77B2FE90280 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8B265E706ABB637BD7CA088F /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		30EBDBF359582B512B52B6A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PlainBee;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.plainbee;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		32BD8144F6BC985EF277570F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8B265E706ABB637BD7CA088F /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		6C0936D09CCA6327E7745733 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.plainbee.PlainBeeTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PlainBee.app/PlainBee";
+			};
+			name = Debug;
+		};
+		9B2912ABAFDA9DC186341C71 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.plainbee.PlainBeeTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PlainBee.app/PlainBee";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		30BF23F17D53A7CCA97626E8 /* Build configuration list for PBXProject "PlainBee" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				301151D0709DE77B2FE90280 /* Debug */,
+				32BD8144F6BC985EF277570F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		37CB2262A46C35815856E914 /* Build configuration list for PBXNativeTarget "PlainBeeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6C0936D09CCA6327E7745733 /* Debug */,
+				9B2912ABAFDA9DC186341C71 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7A47CE2F37D63CE5511CD748 /* Build configuration list for PBXNativeTarget "PlainBee" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				30EBDBF359582B512B52B6A2 /* Debug */,
+				21E02505B6211E7B6004EBD2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 31510A6F239D45BDE7770E8A /* Project object */;
+}

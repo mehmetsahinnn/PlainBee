@@ -1,0 +1,48 @@
+name: PlainBee
+options:
+  bundleIdPrefix: com.plainbee
+  developmentLanguage: tr
+  deploymentTarget:
+    iOS: "26.0"
+configFiles:
+  Debug: Config/Signing.xcconfig
+  Release: Config/Signing.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+targets:
+  PlainBee:
+    type: application
+    platform: iOS
+    sources: [PlainBee]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.plainbee
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: PlainBee
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+  PlainBeeTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [PlainBeeTests]
+    dependencies:
+      - target: PlainBee
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  PlainBee:
+    build:
+      targets:
+        PlainBee: all
+        PlainBeeTests: [test]
+    test:
+      targets: [PlainBeeTests]

@@ -1,0 +1,310 @@
+{
+ "plan": {
+  "mezuniyetimeNeKaldiBilgi": {
+   "gpa": 2.94,
+   "metKrediTotal": 12,
+   "metIngKrediTotal": 12,
+   "tamamlananDersSayisi": 4,
+   "toplamDersSayisi": 10,
+   "ogrenciTamamlananStaj": 0,
+   "dersPlaniVM": {
+    "gerekliMinGPA": 3.0,
+    "gerekliMezuniyetKredisi": 24,
+    "gerekliIngilizceKredi": 7.2,
+    "gerekliStajGunu": 0
+   },
+   "checkMetIngMezuniyetList": null,
+   "checkMetMezuniyetList": [
+    {
+     "bransKodu": "ORN 712E",
+     "crn": null,
+     "dersAdi": "Örnek Tarih ",
+     "dersId": 1,
+     "dilId": 2,
+     "donem": "202610",
+     "grupId": 21,
+     "grupName": "Örnek grup",
+     "harfNotu": "CB+",
+     "isMet": true,
+     "kredisi": "",
+     "kredisiDec": 0,
+     "sayilanKredi": 3,
+     "siraNo": 7
+    },
+    {
+     "bransKodu": "ORN 711E",
+     "crn": null,
+     "dersAdi": "Örnek  Geometri",
+     "dersId": 2,
+     "dilId": 2,
+     "donem": "202610",
+     "grupId": 22,
+     "grupName": "Örnek grup",
+     "harfNotu": "BB",
+     "isMet": true,
+     "kredisi": "3",
+     "kredisiDec": 3,
+     "sayilanKredi": 3,
+     "siraNo": 3
+    },
+    {
+     "bransKodu": "ORN 713E",
+     "crn": null,
+     "dersAdi": "Örnek Kimya",
+     "dersId": 3,
+     "dilId": 2,
+     "donem": "202620",
+     "grupId": 23,
+     "grupName": "Örnek grup",
+     "harfNotu": "AA",
+     "isMet": true,
+     "kredisi": "3",
+     "kredisiDec": 3,
+     "sayilanKredi": 3,
+     "siraNo": 4
+    },
+    {
+     "bransKodu": "ORN 714E",
+     "crn": null,
+     "dersAdi": "Örnek Coğrafya",
+     "dersId": 4,
+     "dilId": 2,
+     "donem": "202620",
+     "grupId": 24,
+     "grupName": "Örnek grup",
+     "harfNotu": "CC",
+     "isMet": true,
+     "kredisi": "",
+     "kredisiDec": 0,
+     "sayilanKredi": 3,
+     "siraNo": 8
+    },
+    {
+     "bransKodu": null,
+     "crn": null,
+     "dersAdi": "Seçmeli Ders III",
+     "dersId": null,
+     "dilId": 0,
+     "donem": null,
+     "grupId": 13,
+     "grupName": "Seçmeli Ders III",
+     "harfNotu": "",
+     "isMet": false,
+     "kredisi": "",
+     "kredisiDec": 0,
+     "sayilanKredi": 0,
+     "siraNo": 9
+    },
+    {
+     "bransKodu": null,
+     "crn": null,
+     "dersAdi": "Seçmeli Ders IV",
+     "dersId": null,
+     "dilId": 0,
+     "donem": null,
+     "grupId": 14,
+     "grupName": "Seçmeli Ders IV",
+     "harfNotu": "",
+     "isMet": false,
+     "kredisi": "",
+     "kredisiDec": 0,
+     "sayilanKredi": 0,
+     "siraNo": 9
+    },
+    {
+     "bransKodu": "ORN 790",
+     "crn": null,
+     "dersAdi": "Örnek Seminer",
+     "dersId": 70,
+     "dilId": 1,
+     "donem": null,
+     "grupId": null,
+     "grupName": null,
+     "harfNotu": "",
+     "isMet": false,
+     "kredisi": "0",
+     "kredisiDec": 0,
+     "sayilanKredi": 0,
+     "siraNo": 2
+    },
+    {
+     "bransKodu": null,
+     "crn": null,
+     "dersAdi": "Zorunlu Seçmeli Ders II",
+     "dersId": null,
+     "dilId": 0,
+     "donem": null,
+     "grupId": 11,
+     "grupName": "Zorunlu Seçmeli Ders II",
+     "harfNotu": "",
+     "isMet": false,
+     "kredisi": "3",
+     "kredisiDec": 3,
+     "sayilanKredi": 0,
+     "siraNo": 5
+    },
+    {
+     "bransKodu": null,
+     "crn": null,
+     "dersAdi": "Zorunlu Seçmeli Ders III",
+     "dersId": null,
+     "dilId": 0,
+     "donem": null,
+     "grupId": 12,
+     "grupName": "Zorunlu Seçmeli Ders III",
+     "harfNotu": "",
+     "isMet": false,
+     "kredisi": "3",
+     "kredisiDec": 3,
+     "sayilanKredi": 0,
+     "siraNo": 5
+    },
+    {
+     "bransKodu": "ORN TEZ",
+     "crn": null,
+     "dersAdi": "Tez Çalışması",
+     "dersId": 50,
+     "dilId": 1,
+     "donem": null,
+     "grupId": null,
+     "grupName": null,
+     "harfNotu": "",
+     "isMet": false,
+     "kredisi": "0",
+     "kredisiDec": 0,
+     "sayilanKredi": 0,
+     "siraNo": 1
+    },
+    {
+     "bransKodu": "ORN 790E",
+     "crn": null,
+     "dersAdi": "Sample Seminar",
+     "dersId": 70,
+     "dilId": 2,
+     "donem": null,
+     "grupId": null,
+     "grupName": null,
+     "harfNotu": "",
+     "isMet": false,
+     "kredisi": "0",
+     "kredisiDec": 0,
+     "sayilanKredi": 0,
+     "siraNo": 2
+    }
+   ],
+   "unusedSinifOgrenciList": []
+  },
+  "statusCode": 0
+ },
+ "groups": [
+  {
+   "id": 13,
+   "courses": {
+    "grupDersBilgiList": [],
+    "statusCode": 0
+   }
+  },
+  {
+   "id": 14,
+   "courses": {
+    "grupDersBilgiList": null,
+    "statusCode": 0
+   }
+  },
+  {
+   "id": 11,
+   "courses": {
+    "grupDersBilgiList": [
+     {
+      "dersKodu": "BLG 101E",
+      "dersAdi": "Örnek Programlama",
+      "kredisi": "3"
+     },
+     {
+      "dersKodu": "ORN 721",
+      "dersAdi": "Örnek Resim",
+      "kredisi": "3"
+     },
+     {
+      "dersKodu": "ORN 721E",
+      "dersAdi": "Sample Drawing",
+      "kredisi": "3"
+     },
+     {
+      "dersKodu": "ORN 713E",
+      "dersAdi": "Örnek Kimya",
+      "kredisi": "3"
+     },
+     {
+      "dersKodu": "ORN 722E",
+      "dersAdi": "Örnek Müzik",
+      "kredisi": "3"
+     },
+     {
+      "dersKodu": "ORN 723E",
+      "dersAdi": "Örnek Heykel",
+      "kredisi": "3"
+     }
+    ],
+    "statusCode": 0
+   }
+  },
+  {
+   "id": 12,
+   "courses": {
+    "grupDersBilgiList": [
+     {
+      "dersKodu": "BLG 101E",
+      "dersAdi": "Örnek Programlama",
+      "kredisi": "3"
+     },
+     {
+      "dersKodu": "ORN 721",
+      "dersAdi": "Örnek Resim",
+      "kredisi": "3"
+     },
+     {
+      "dersKodu": "ORN 721E",
+      "dersAdi": "Sample Drawing",
+      "kredisi": "3"
+     },
+     {
+      "dersKodu": "ORN 713E",
+      "dersAdi": "Örnek Kimya",
+      "kredisi": "3"
+     },
+     {
+      "dersKodu": "ORN 722E",
+      "dersAdi": "Örnek Müzik",
+      "kredisi": "3"
+     },
+     {
+      "dersKodu": "ORN 723E",
+      "dersAdi": "Örnek Heykel",
+      "kredisi": "3"
+     }
+    ],
+    "statusCode": 0
+   }
+  }
+ ],
+ "enrolled": {
+  "kayitSinifResultList": [
+   {
+    "crn": "1",
+    "donem": "202710",
+    "bransKodu": "BLG",
+    "dersKodu": "101E",
+    "dersAdiTR": "Örnek  Programlama"
+   },
+   {
+    "crn": "2",
+    "donem": "202710",
+    "bransKodu": "BLG",
+    "dersKodu": "202",
+    "dersAdiTR": "Örnek Veri Yapıları"
+   }
+  ],
+  "statusCode": 0
+ }
+}

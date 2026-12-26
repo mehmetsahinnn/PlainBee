@@ -1,0 +1,88 @@
+{
+ "d": {
+  "__type": "service_service+FoodListInformationResponse",
+  "FoodList": [
+   {
+    "ObjectId": 9001,
+    "FoodName": "Örnek Domates Çorbası",
+    "FoodType": "Çorba",
+    "TotalWeight": "120,50",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": [
+     {
+      "ObjectId": 1,
+      "SideEffectName": "Gluten içeren tahıllar ve bunların ürünleri"
+     }
+    ]
+   },
+   {
+    "ObjectId": 9002,
+    "FoodName": "Örnek Köfte",
+    "FoodType": "Ana Yemek",
+    "TotalWeight": "433,49",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": [
+     {
+      "ObjectId": 2,
+      "SideEffectName": "Yumurta ve yumurta ürünleri"
+     },
+     {
+      "ObjectId": 1,
+      "SideEffectName": "Gluten içeren tahıllar ve bunların ürünleri"
+     },
+     {
+      "ObjectId": 6,
+      "SideEffectName": "Süt ve süt ürünleri (laktoz dahil)"
+     },
+     {
+      "ObjectId": 6,
+      "SideEffectName": "Süt ve süt ürünleri (laktoz dahil)"
+     },
+     {
+      "ObjectId": 1,
+      "SideEffectName": "Gluten içeren tahıllar ve bunların ürünleri"
+     }
+    ]
+   },
+   {
+    "ObjectId": 9003,
+    "FoodName": "Peynirli Erişte",
+    "FoodType": "Yan Yemek",
+    "TotalWeight": "310,00",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": [
+     {
+      "ObjectId": 1,
+      "SideEffectName": "Gluten içeren tahıllar ve bunların ürünleri"
+     },
+     {
+      "ObjectId": 2,
+      "SideEffectName": "Yumurta ve yumurta ürünleri"
+     },
+     {
+      "ObjectId": 6,
+      "SideEffectName": "Süt ve süt ürünleri (laktoz dahil)"
+     }
+    ]
+   },
+   {
+    "ObjectId": 9004,
+    "FoodName": "Mevsim Salatası",
+    "FoodType": "Tatlı-Salata-Meyve-İçecek Çeşitleri",
+    "TotalWeight": "85,20",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": []
+   },
+   {
+    "ObjectId": 9005,
+    "FoodName": "Limonata",
+    "FoodType": "Tatlı-Salata-Meyve-İçecek Çeşitleri",
+    "TotalWeight": "70,00",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": []
+   }
+  ],
+  "StatusCode": 0,
+  "ResultMessage": "İşlem başarılı"
+ }
+}

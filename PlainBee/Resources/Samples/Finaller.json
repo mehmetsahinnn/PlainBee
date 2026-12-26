@@ -1,0 +1,48 @@
+{
+ "finalBilgiList": [
+  {
+   "crn": "2",
+   "dersKodu": "BLG 202",
+   "dersAdiTR": "Örnek Veri Yapıları",
+   "dersAdiEN": "Örnek Veri Yapıları",
+   "donemKodu": "202710",
+   "donemAdi": "2026-2027 Güz Dönemi",
+   "baslangicTarihi": "{{iso+17 13:30}}:00",
+   "bitisTarihi": "{{iso+17 15:30}}:00",
+   "finalMekanList": [
+    {
+     "binaAdi": "İlgili Bölümce Açıklanacak",
+     "derslikKodu": "İlgili Bölümce Açıklanacak"
+    }
+   ]
+  },
+  {
+   "crn": "1",
+   "dersKodu": "BLG 101E",
+   "dersAdiTR": "Örnek  Programlama",
+   "dersAdiEN": "Örnek  Programlama",
+   "donemKodu": "202710",
+   "donemAdi": "2026-2027 Güz Dönemi",
+   "baslangicTarihi": "{{iso+10 10:00}}:00",
+   "bitisTarihi": "{{iso+10 12:00}}:00",
+   "finalMekanList": [
+    {
+     "binaAdi": "Örnek Bina",
+     "derslikKodu": "A 101"
+    }
+   ]
+  },
+  {
+   "crn": "3",
+   "dersKodu": "BLG 303",
+   "dersAdiTR": "Örnek Geçmiş Sınav",
+   "dersAdiEN": "Örnek Geçmiş Sınav",
+   "donemKodu": "202710",
+   "donemAdi": "2026-2027 Güz Dönemi",
+   "baslangicTarihi": "{{iso-1 09:00}}:00",
+   "bitisTarihi": "{{iso-1 11:00}}:00",
+   "finalMekanList": null
+  }
+ ],
+ "statusCode": 0
+}

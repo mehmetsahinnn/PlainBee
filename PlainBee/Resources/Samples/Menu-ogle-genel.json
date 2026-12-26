@@ -1,0 +1,75 @@
+{
+ "d": {
+  "__type": "service_service+FoodListInformationResponse",
+  "FoodList": [
+   {
+    "ObjectId": 9001,
+    "FoodName": "Örnek Sebze Çorbası",
+    "FoodType": "Çorba",
+    "TotalWeight": "101,25",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": [
+     {
+      "ObjectId": 1,
+      "SideEffectName": "Gluten içeren tahıllar ve bunların ürünleri"
+     },
+     {
+      "ObjectId": 6,
+      "SideEffectName": "Süt ve süt ürünleri (laktoz dahil)"
+     }
+    ]
+   },
+   {
+    "ObjectId": 9002,
+    "FoodName": "Fırında   Örnek Tavuk",
+    "FoodType": "Ana Yemek",
+    "TotalWeight": "402,60",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": []
+   },
+   {
+    "ObjectId": 9003,
+    "FoodName": "Sade Pilav",
+    "FoodType": "Yan Yemek",
+    "TotalWeight": "350,00",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": []
+   },
+   {
+    "ObjectId": 9004,
+    "FoodName": "Meyve Tabağı",
+    "FoodType": "Tatlı-Salata-Meyve-İçecek Çeşitleri",
+    "TotalWeight": "90,40",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": []
+   },
+   {
+    "ObjectId": 9005,
+    "FoodName": "Fındıklı Puding",
+    "FoodType": "Tatlı-Salata-Meyve-İçecek Çeşitleri",
+    "TotalWeight": "250,75",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": [
+     {
+      "ObjectId": 6,
+      "SideEffectName": "Süt ve süt ürünleri (laktoz dahil)"
+     },
+     {
+      "ObjectId": 7,
+      "SideEffectName": "Sert kabuklu meyveler ve bunların ürünleri"
+     }
+    ]
+   },
+   {
+    "ObjectId": 9006,
+    "FoodName": "Garnitür Havuç",
+    "FoodType": "Garnitür",
+    "TotalWeight": "60,10",
+    "FoodNutritiveInformationList": null,
+    "FoodSideEffectInformationList": []
+   }
+  ],
+  "StatusCode": 0,
+  "ResultMessage": "İşlem başarılı"
+ }
+}

@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Xcode: build output and per-user state (holds user names, paths and device ids)
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcresult
+
+# Signing and secrets
+Config/Local.xcconfig
+*.mobileprovision
+*.p12
+*.p8
+*.cer
+*.certSigningRequest
+*.pem
+*.key
+.env
+.env.*
+
+# Built apps
+*.ipa
+*.dSYM/
+*.xcarchive/
