@@ -15,8 +15,6 @@
 
 PlainBee, İTÜ öğrenci sayfalarını telefonda rahat okunan ekranlara dönüştürür. Web sitesini pencere içinde göstermez: iPhone'da SwiftUI, Android'de Jetpack Compose ile yazılmış iki ayrı yerel uygulamadır.
 
-> [!NOTE]
-> Kişisel bir projedir, resmî bir İTÜ uygulaması değildir.
 
 ## Ekranlar
 
