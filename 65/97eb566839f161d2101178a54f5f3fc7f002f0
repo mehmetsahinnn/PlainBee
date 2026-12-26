@@ -1,0 +1,277 @@
+.gitignore
+  s_3dde7b4fb94db0::t_811a850033655b 1-26
+Config/Signing.xcconfig
+  s_3dde7b4fb94db0::t_405f8786b97290 1-3
+PlainBee.xcodeproj/project.pbxproj
+  s_3dde7b4fb94db0::t_8065b407bd6ed7 1-726
+PlainBee.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+  s_3dde7b4fb94db0::t_1fbd3240fa7256 1-7
+PlainBee.xcodeproj/xcshareddata/xcschemes/PlainBee.xcscheme
+  s_3dde7b4fb94db0::t_9d708750f8076f 1-116
+PlainBee/App/AppModel.swift
+  s_3dde7b4fb94db0::t_c1713eb79a1451 1-131
+PlainBee/App/PlainBeeApp.swift
+  s_3dde7b4fb94db0::t_d8aca56f141428 1-14
+PlainBee/App/Resource.swift
+  s_3dde7b4fb94db0::t_551bb5640bb561 1-33
+PlainBee/Ninova/DailyMenu.swift
+  s_3dde7b4fb94db0::t_42d63637ee0db7 1-137
+PlainBee/Ninova/ExamCalendar.swift
+  s_3dde7b4fb94db0::t_f5a454e27bc2bd 1-54
+PlainBee/Ninova/FileDownload.swift
+  s_3dde7b4fb94db0::t_9604fa99807b72 1-55
+PlainBee/Ninova/GradeForecast.swift
+  s_3dde7b4fb94db0::t_053a9c5bc6a6ad 1-119
+PlainBee/Ninova/Graduation.swift
+  s_3dde7b4fb94db0::t_82ac75fd56320e 1-220
+PlainBee/Ninova/HTMLExtractor.swift
+  s_3dde7b4fb94db0::t_a4ea1099495105 1-28
+PlainBee/Ninova/LiveSite.swift
+  s_3dde7b4fb94db0::t_cdea6627e0e645 1-189
+PlainBee/Ninova/LoginForm.swift
+  s_3dde7b4fb94db0::t_38993ae8762b8e 1-65
+PlainBee/Ninova/Models.swift
+  s_3dde7b4fb94db0::t_7fff4abbb393b1 1-120
+PlainBee/Ninova/NinovaError.swift
+  s_3dde7b4fb94db0::t_5557bcd23df4ad 1-43
+PlainBee/Ninova/OBSSource.swift
+  s_3dde7b4fb94db0::t_26540a21a5c3b4 1-81
+PlainBee/Ninova/Page.swift
+  s_3dde7b4fb94db0::t_3375bdbfb3f8ae 1-101
+PlainBee/Ninova/PageStore.swift
+  s_3dde7b4fb94db0::t_357b7a05b314fd 1-122
+PlainBee/Ninova/SampleNinova.swift
+  s_3dde7b4fb94db0::t_5d68a617efe5c1 1-73
+PlainBee/Ninova/SessionVault.swift
+  s_3dde7b4fb94db0::t_d930f087c4fdc9 1-80
+PlainBee/Ninova/Site.swift
+  s_3dde7b4fb94db0::t_f5a569f165d9c0 1-48
+PlainBee/Resources/Assets.xcassets/AccentColor.colorset/Contents.json
+  s_3dde7b4fb94db0::t_f004bc4e99cbe9 1-4
+PlainBee/Resources/Assets.xcassets/AppIcon.appiconset/Contents.json
+  s_3dde7b4fb94db0::t_a96e53544fc7c9 1
+PlainBee/Resources/Assets.xcassets/Contents.json
+  s_3dde7b4fb94db0::t_6bb9f176eae69b 1
+PlainBee/Resources/Extractors.js
+  s_3dde7b4fb94db0::t_3fd7b9a55921b8 1-267
+PlainBee/Resources/Samples/1.10-Duyurular.html
+  s_3dde7b4fb94db0::t_1df4c718ec321e 1
+PlainBee/Resources/Samples/1.10-Notlar.html
+  s_3dde7b4fb94db0::t_03db6201941e17 1
+PlainBee/Resources/Samples/1.10-Odevler.html
+  s_3dde7b4fb94db0::t_0709a42e96962d 1
+PlainBee/Resources/Samples/1.10-SinifBilgileri.html
+  s_3dde7b4fb94db0::t_d82be50e717cf2 1
+PlainBee/Resources/Samples/1.10-Yoklama.html
+  s_3dde7b4fb94db0::t_65c034b45b86c0 1
+PlainBee/Resources/Samples/2.20-Duyurular.html
+  s_3dde7b4fb94db0::t_eb71b975f9cdf3 1
+PlainBee/Resources/Samples/2.20-Notlar.html
+  s_3dde7b4fb94db0::t_a8371cc4477ed5 1
+PlainBee/Resources/Samples/2.20-Odevler.html
+  s_3dde7b4fb94db0::t_62eaeab554379b 1
+PlainBee/Resources/Samples/2.20-SinifBilgileri.html
+  s_3dde7b4fb94db0::t_ef5664e64b8699 1
+PlainBee/Resources/Samples/2.20-Yoklama.html
+  s_3dde7b4fb94db0::t_9f0435d641dcfc 1
+PlainBee/Resources/Samples/DersDosyalari.html
+  s_3dde7b4fb94db0::t_6418722bcdb8fa 1
+PlainBee/Resources/Samples/Duyuru-1.html
+  s_3dde7b4fb94db0::t_3de3e8130a5ab4 1
+PlainBee/Resources/Samples/Duyuru-2.html
+  s_3dde7b4fb94db0::t_71be5af9c73507 1
+PlainBee/Resources/Samples/Duyuru-3.html
+  s_3dde7b4fb94db0::t_d2d5fe83ed4b76 1
+PlainBee/Resources/Samples/Finaller.json
+  s_3dde7b4fb94db0::t_adb09f0180736c 1-48
+PlainBee/Resources/Samples/Kampus-1-Duyurular.html
+  s_3dde7b4fb94db0::t_d7537fe092a212 1
+PlainBee/Resources/Samples/Kampus-1-Odevler.html
+  s_3dde7b4fb94db0::t_2c4e1d826830cf 1
+PlainBee/Resources/Samples/Kampus-1.html
+  s_3dde7b4fb94db0::t_642a7cbd526783 1
+PlainBee/Resources/Samples/Menu-aksam-genel.json
+  s_3dde7b4fb94db0::t_6c9eb289a5f064 1-88
+PlainBee/Resources/Samples/Menu-aksam-vegan.json
+  s_3dde7b4fb94db0::t_cc8039631afd5c 1-51
+PlainBee/Resources/Samples/Menu-ogle-genel.json
+  s_3dde7b4fb94db0::t_41cbe49b28283b 1-75
+PlainBee/Resources/Samples/Menu-ogle-vegan.json
+  s_3dde7b4fb94db0::t_0031a4f673c025 1-46
+PlainBee/Resources/Samples/Mezuniyet.json
+  s_3dde7b4fb94db0::t_4a15a36499229d 1-310
+PlainBee/Resources/Samples/Odev-6.html
+  s_3dde7b4fb94db0::t_0624132ba17e71 1
+PlainBee/Resources/Samples/Odev-7.html
+  s_3dde7b4fb94db0::t_2045ea07248da9 1
+PlainBee/Resources/Samples/Odev-8.html
+  s_3dde7b4fb94db0::t_d0fb9f4470af60 1
+PlainBee/Resources/Samples/SinifDosyalari-g50.html
+  s_3dde7b4fb94db0::t_e21f5967031c79 1
+PlainBee/Resources/Samples/SinifDosyalari.html
+  s_3dde7b4fb94db0::t_287a9d99df8743 1
+PlainBee/Views/AnnouncementViews.swift
+  s_3dde7b4fb94db0::t_2fa67f1f9e2750 1-54
+PlainBee/Views/AssignmentViews.swift
+  s_3dde7b4fb94db0::t_8709dfea95bfb3 1-97
+PlainBee/Views/CourseViews.swift
+  s_3dde7b4fb94db0::t_2f5e5a864d75f4 1-188
+PlainBee/Views/ExamViews.swift
+  s_3dde7b4fb94db0::t_d249df11116ba9 1-67
+PlainBee/Views/FilesView.swift
+  s_3dde7b4fb94db0::t_8db323ad96d0dc 1-109
+PlainBee/Views/GradePlannerView.swift
+  s_3dde7b4fb94db0::t_e1a64c563d917f 1-188
+PlainBee/Views/GraduationViews.swift
+  s_3dde7b4fb94db0::t_c9618e6a875f20 1-134
+PlainBee/Views/HomeView.swift
+  s_3dde7b4fb94db0::t_9111ed896576ee 1-50
+PlainBee/Views/LoginView.swift
+  s_3dde7b4fb94db0::t_95b524adc753f0 1-100
+PlainBee/Views/MenuView.swift
+  s_3dde7b4fb94db0::t_5d14d1f0468019 1-122
+PlainBee/Views/NinovaWebSheet.swift
+  s_3dde7b4fb94db0::t_8b0ea5cd0c2d7a 1-169
+PlainBee/Views/PageList.swift
+  s_3dde7b4fb94db0::t_340ab5a3024598 1-109
+PlainBee/Views/RootView.swift
+  s_3dde7b4fb94db0::t_3c087805876cbd 1-136
+PlainBee/Views/SettingsView.swift
+  s_3dde7b4fb94db0::t_a6b514517795a8 1-37
+PlainBeeTests/ExtractorTests.swift
+  s_3dde7b4fb94db0::t_88344ee8fd6cd6 1-118
+PlainBeeTests/GraduationTests.swift
+  s_3dde7b4fb94db0::t_20f77ffa1f5cbc 1-240
+PlainBeeTests/MenuTests.swift
+  s_3dde7b4fb94db0::t_0b42d9170d4cbd 1-188
+PlainBeeTests/SessionTests.swift
+  s_3dde7b4fb94db0::t_df7557b79f4079 1-138
+android/.gitignore
+  s_3dde7b4fb94db0::t_304f3180ead839 1-25
+android/app/build.gradle.kts
+  s_3dde7b4fb94db0::t_b48992ca8a25e8 1-60
+android/app/src/androidTest/java/com/plainbee/ExtractorTest.kt
+  s_3dde7b4fb94db0::t_f45cab124a8285 1-132
+android/app/src/androidTest/java/com/plainbee/LoginTest.kt
+  s_3dde7b4fb94db0::t_cd90b5862ade5e 1-120
+android/app/src/main/AndroidManifest.xml
+  s_3dde7b4fb94db0::t_bc3a7f5a5579d1 1-40
+android/app/src/main/java/com/plainbee/MainActivity.kt
+  s_3dde7b4fb94db0::t_7be9e50f8d6eef 1-45
+android/app/src/main/java/com/plainbee/app/AppModel.kt
+  s_3dde7b4fb94db0::t_81d640672bcb30 1-238
+android/app/src/main/java/com/plainbee/app/Navigator.kt
+  s_3dde7b4fb94db0::t_f2942be35e5d8c 1-64
+android/app/src/main/java/com/plainbee/app/Resource.kt
+  s_3dde7b4fb94db0::t_bf526e4c7461ab 1-49
+android/app/src/main/java/com/plainbee/data/DailyMenu.kt
+  s_3dde7b4fb94db0::t_eea0c6ade61ab2 1-103
+android/app/src/main/java/com/plainbee/data/ExamCalendar.kt
+  s_3dde7b4fb94db0::t_b3549378a36f1b 1-41
+android/app/src/main/java/com/plainbee/data/GradeForecast.kt
+  s_3dde7b4fb94db0::t_d012b5eb1cd11a 1-131
+android/app/src/main/java/com/plainbee/data/Graduation.kt
+  s_3dde7b4fb94db0::t_9ef040b9503a25 1-202
+android/app/src/main/java/com/plainbee/data/Json.kt
+  s_3dde7b4fb94db0::t_7e6f481134caec 1-42
+android/app/src/main/java/com/plainbee/data/Models.kt
+  s_3dde7b4fb94db0::t_53e7aeb0ad03a8 1-96
+android/app/src/main/java/com/plainbee/data/NinovaError.kt
+  s_3dde7b4fb94db0::t_8f4ca8c06db834 1-39
+android/app/src/main/java/com/plainbee/data/OBSSource.kt
+  s_3dde7b4fb94db0::t_1e6c5be353f2d3 1-66
+android/app/src/main/java/com/plainbee/data/Page.kt
+  s_3dde7b4fb94db0::t_54c3a99ed3b8e4 1-52
+android/app/src/main/java/com/plainbee/data/PageStore.kt
+  s_3dde7b4fb94db0::t_847c40aec030eb 1-103
+android/app/src/main/java/com/plainbee/data/SampleNinova.kt
+  s_3dde7b4fb94db0::t_f565c84b852dbb 1-54
+android/app/src/main/java/com/plainbee/data/Site.kt
+  s_3dde7b4fb94db0::t_6f0e76b0db69dc 1-43
+android/app/src/main/java/com/plainbee/session/HiddenBrowser.kt
+  s_3dde7b4fb94db0::t_4e62ad53729524 1-96
+android/app/src/main/java/com/plainbee/session/HtmlExtractor.kt
+  s_3dde7b4fb94db0::t_9db2deb263a13f 1-47
+android/app/src/main/java/com/plainbee/session/LiveSite.kt
+  s_3dde7b4fb94db0::t_4fb76581e3d762 1-210
+android/app/src/main/java/com/plainbee/session/LoginForm.kt
+  s_3dde7b4fb94db0::t_6eff034acc4b0b 1-75
+android/app/src/main/java/com/plainbee/session/SessionVault.kt
+  s_3dde7b4fb94db0::t_1f0011a5c47066 1-84
+android/app/src/main/java/com/plainbee/ui/Components.kt
+  s_3dde7b4fb94db0::t_d8302b99e6f6e7 1-322
+android/app/src/main/java/com/plainbee/ui/CourseScreens.kt
+  s_3dde7b4fb94db0::t_3edb93630ffa12 1-245
+android/app/src/main/java/com/plainbee/ui/Files.kt
+  s_3dde7b4fb94db0::t_d4ece8c9fe4daf 1-120
+android/app/src/main/java/com/plainbee/ui/Format.kt
+  s_3dde7b4fb94db0::t_49107de1f65e98 1-52
+android/app/src/main/java/com/plainbee/ui/Glass.kt
+  s_3dde7b4fb94db0::t_a24d1d5d202380 1-265
+android/app/src/main/java/com/plainbee/ui/GraduationScreens.kt
+  s_3dde7b4fb94db0::t_d38f38e10cd67d 1-287
+android/app/src/main/java/com/plainbee/ui/IslandBar.kt
+  s_3dde7b4fb94db0::t_0df22e5e030fd7 1-78
+android/app/src/main/java/com/plainbee/ui/MenuScreen.kt
+  s_3dde7b4fb94db0::t_1c44d2fd4d3032 1-117
+android/app/src/main/java/com/plainbee/ui/NewsScreens.kt
+  s_3dde7b4fb94db0::t_6bfe0286326f8a 1-148
+android/app/src/main/java/com/plainbee/ui/RootScreen.kt
+  s_3dde7b4fb94db0::t_062f9f16f335e2 1-165
+android/app/src/main/java/com/plainbee/ui/Theme.kt
+  s_3dde7b4fb94db0::t_20154b5982addb 1-65
+android/app/src/main/java/com/plainbee/ui/WebScreens.kt
+  s_3dde7b4fb94db0::t_3006c65dfc146d 1-235
+android/app/src/main/res/mipmap-anydpi/ic_launcher.xml
+  s_3dde7b4fb94db0::t_1b23c33ce4d998 1-4
+android/app/src/main/res/values-night/themes.xml
+  s_3dde7b4fb94db0::t_3d37780fb0b9cd 1
+android/app/src/main/res/values/themes.xml
+  s_3dde7b4fb94db0::t_3b3d0f7e2684da 1
+android/app/src/main/res/xml/data_extraction_rules.xml
+  s_3dde7b4fb94db0::t_2b1fdb11b6bfa9 1-4
+android/app/src/main/res/xml/file_paths.xml
+  s_3dde7b4fb94db0::t_16d5d75e579d97 1
+android/app/src/test/java/com/plainbee/GraduationTest.kt
+  s_3dde7b4fb94db0::t_2857e841c6e98c 1-231
+android/app/src/test/java/com/plainbee/MenuTest.kt
+  s_3dde7b4fb94db0::t_b362e2b7ca0ccf 1-161
+android/app/src/test/java/com/plainbee/SessionTest.kt
+  s_3dde7b4fb94db0::t_ca2d789876da1f 1-72
+android/app/src/test/java/com/plainbee/TestSupport.kt
+  s_3dde7b4fb94db0::t_b9d8e714b5c70e 1-37
+android/build.gradle.kts
+  s_3dde7b4fb94db0::t_0b22339a1405ac 1-6
+android/gradle.properties
+  s_3dde7b4fb94db0::t_15a153870327e3 1-6
+android/gradle/libs.versions.toml
+  s_3dde7b4fb94db0::t_87d15a322f5304 1-35
+android/gradle/wrapper/gradle-wrapper.properties
+  s_3dde7b4fb94db0::t_0a224dd2b6c1e9 1-7
+android/gradlew
+  s_3dde7b4fb94db0::t_aab989eb64ac6c 1-251
+android/gradlew.bat
+  s_3dde7b4fb94db0::t_5b4f3244687de2 1-94
+android/settings.gradle.kts
+  s_3dde7b4fb94db0::t_76d8866139a4d7 1-16
+docs/tasarim.md
+  s_3dde7b4fb94db0::t_c4f16843f30f7a 1-90
+project.yml
+  s_3dde7b4fb94db0::t_11f75795d8780d 1-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6597eb566839f161d2101178a54f5f3fc7f002f0",
+  "prompts": {},
+  "sessions": {
+    "s_3dde7b4fb94db0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "77911379-480c-440d-93af-42268bda1cdb",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "mehmetsahinnn <93222434+mehmetsahinnn@users.noreply.github.com>"
+    }
+  }
+}
