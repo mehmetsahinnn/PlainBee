@@ -24,3 +24,6 @@ Config/Local.xcconfig
 *.ipa
 *.dSYM/
 *.xcarchive/
+
+# Local notes
+docs/
